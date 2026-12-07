@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Wasl</title>
+  <!-- Hébergement dans un sous-dossier : adapter cette base ET la constante « base » de service-worker.published.js. -->
+  <base href="/" />
+  <meta name="description" content="Suis tes dépenses à partir de tes tickets de caisse." />
+  <meta name="theme-color" content="#0f6b5c" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="Wasl" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" type="image/png" href="icons/favicon.png" />
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+  <link rel="stylesheet" href="_content/Wasl.UI/css/app.css" />
+</head>
+
+<body>
+  <div id="app">
+    <div class="splash" role="status" aria-live="polite">
+      <div class="splash__mark" aria-hidden="true"></div>
+      <span class="sr-only">Chargement...</span>
+    </div>
+  </div>
+
+  <div id="blazor-error-ui">
+    <span>Une erreur est survenue.</span>
+    <a href="." class="reload">Recharger</a>
+    <span class="dismiss" role="button" aria-label="Fermer">&#x2715;</span>
+  </div>
+
+  <script src="_framework/blazor.webassembly.js"></script>
+  <script>
+    // Enregistrement du service worker. La promesse est exposée pour que l'interface puisse détecter les mises à jour.
+    if ("serviceWorker" in navigator) {
+      window.waslSwReady = navigator.serviceWorker.register("service-worker.js", { updateViaCache: "none" });
+    }
+  </script>
+</body>
+
+</html>

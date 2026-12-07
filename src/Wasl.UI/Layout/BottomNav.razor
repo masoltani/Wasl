@@ -1,0 +1,12 @@
+@inject IStringLocalizer<Strings> L
+
+<nav class="bottom-nav" aria-label="@L["Nav_Label"]">
+    <NavLink class="bottom-nav__item" href="" Match="NavLinkMatch.All">
+        <span class="bottom-nav__icon" aria-hidden="true">&#8962;</span>
+        <span>@L["Nav_Home"]</span>
+    </NavLink>
+    <NavLink class="bottom-nav__item" href="plus">
+        <span class="bottom-nav__icon" aria-hidden="true">&#8943;</span>
+        <span>@L["Nav_More"]</span>
+    </NavLink>
+</nav>

@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Application : cas d'usage et interfaces (dépôts, services externes). Dépend du domaine seulement. -->
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Wasl.Domain\Wasl.Domain.csproj" />
+  </ItemGroup>
+
+</Project>

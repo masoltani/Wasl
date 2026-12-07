@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Wasl.Domain/Wasl.Domain.csproj" />
+    <Project Path="src/Wasl.Application/Wasl.Application.csproj" />
+    <Project Path="src/Wasl.Client.Core/Wasl.Client.Core.csproj" />
+    <Project Path="src/Wasl.UI/Wasl.UI.csproj" />
+    <Project Path="src/Wasl.Web/Wasl.Web.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Wasl.Domain.Tests/Wasl.Domain.Tests.csproj" />
+    <Project Path="tests/Wasl.Client.Core.Tests/Wasl.Client.Core.Tests.csproj" />
+    <Project Path="tests/Wasl.Web.Tests/Wasl.Web.Tests.csproj" />
+  </Folder>
+</Solution>

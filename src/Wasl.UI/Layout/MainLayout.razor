@@ -1,0 +1,12 @@
+@inherits LayoutComponentBase
+@inject IStringLocalizer<Strings> L
+
+<div class="app-shell">
+    <a class="skip-link" href="#main">@L["Skip_To_Content"]</a>
+
+    <main class="app-main" id="main">
+        @Body
+    </main>
+
+    <BottomNav />
+</div>

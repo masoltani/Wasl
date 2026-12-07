@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk.Razor">
+
+  <!-- Bibliothèque de classes Razor : toute l'interface. Réutilisable par l'hôte web (PWA) et par un futur hôte
+       MAUI Blazor Hybrid (Windows, macOS, Android, iOS). Aucune logique propre à un hôte ici. -->
+
+  <ItemGroup>
+    <SupportedPlatform Include="browser" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Components.Web" />
+    <PackageReference Include="Microsoft.Extensions.Localization" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Wasl.Domain\Wasl.Domain.csproj" />
+    <ProjectReference Include="..\Wasl.Application\Wasl.Application.csproj" />
+  </ItemGroup>
+
+</Project>

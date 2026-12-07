@@ -1,0 +1,16 @@
+@page "/plus"
+@inject IStringLocalizer<Strings> L
+
+<PageTitle>@L["Nav_More"] · @L["App_Name"]</PageTitle>
+
+<section class="page">
+    <h1>@L["Nav_More"]</h1>
+
+    <h2>@L["About_Title"]</h2>
+    <dl class="facts">
+        <dt>@L["About_Name"]</dt>
+        <dd>@AppInfo.Name</dd>
+        <dt>@L["About_Version"]</dt>
+        <dd>@AppInfo.Version</dd>
+    </dl>
+</section>
